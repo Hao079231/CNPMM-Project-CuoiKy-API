@@ -4,8 +4,8 @@ const { verifyAdmin } = require("../middleware/VerifyAdmin")
 const router = express.Router()
 
 router
-    .get("/:id", userController.getById)
-    .patch("/:id", userController.updateById)
+    .get("/profile", userController.getById)
+    .patch("/update", userController.updateById)
 
     .get("/", verifyAdmin, userController.getAll)
 
